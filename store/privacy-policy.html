@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripMap Copilot - Privacy Policy / 隐私权政策</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 820px;
+      margin: 40px auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 36px 40px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    h1 { font-size: 26px; margin: 0 0 8px; color: #0f172a; }
+    .meta { color: #64748b; font-size: 14px; margin-bottom: 24px; }
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 20px; margin-top: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; }
+    h3 { font-size: 16px; margin-top: 20px; color: #1e293b; }
+    p, li { font-size: 15px; color: #334155; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    hr { border: none; border-top: 1px solid #e2e8f0; margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% Local Storage · Zero Data Collection</span>
+    <h1>TripMap Copilot 隐私权政策 / Privacy Policy</h1>
+    <div class="meta">生效日期 / Effective Date: 2026-12-17</div>
+
+    <h2>中文版</h2>
+    <h3>1. 核心承诺：零服务器、纯本地存储</h3>
+    <p>TripMap Copilot <strong>不拥有、不运营任何后端服务器，也不接入任何统计、广告或遥测 SDK</strong>。你创建的全部旅游行程、地点收藏、备注、出发日期及换乘耗时记录，<strong>100% 仅保存在你当前浏览器的本地存储（<code>chrome.storage.local</code>）中</strong>，绝不会上传或传输至开发者及任何第三方。</p>
+
+    <h3>2. 数据处理说明</h3>
+    <ul>
+      <li><strong>行程看板数据</strong>：行程名称、日程安排、地点名称/地址/坐标、备注与换乘记录仅存于本机 <code>chrome.storage.local</code>。</li>
+      <li><strong>当前地图页面抓点</strong>：仅在 Google Maps、高德地图、百度地图页面且由你主动操作时，在本地读取当前展示的地点标题、地址或 URL 坐标加入看板，不记录浏览历史。</li>
+      <li><strong>离线导出与导入</strong>：JSON 备份、Markdown、离线 HTML 手机路书及海报图片均在浏览器本地离线生成。</li>
+    </ul>
+
+    <h3>3. 权限最小化</h3>
+    <ul>
+      <li><code>storage</code>：唯一扩展权限，用于本机持久化保存行程。</li>
+      <li><strong>主机匹配范围</strong>：仅限 Google Maps、高德地图（<code>ditu.amap.com</code> / <code>www.amap.com</code>）与百度地图（<code>map.baidu.com</code>），无法访问其他网站。</li>
+    </ul>
+
+    <h3>4. 数据删除</h3>
+    <p>你可随时在插件内删除任意行程，或直接卸载扩展以彻底清空浏览器本地存储中的全部数据。</p>
+
+    <hr />
+
+    <h2>English Version</h2>
+    <h3>1. Core Commitment: Zero Servers, 100% Local Storage</h3>
+    <p>TripMap Copilot <strong>does not operate any backend servers and contains zero analytics, tracking, advertising, or telemetry SDKs</strong>. All itineraries, places, notes, dates, and transit records you create are stored <strong>exclusively on your device via <code>chrome.storage.local</code></strong> and are never transmitted to the developer or any third party.</p>
+
+    <h3>2. Data Processed</h3>
+    <ul>
+      <li><strong>Itinerary Data</strong>: Stored strictly locally in <code>chrome.storage.local</code> to persist your multi-day board across sessions.</li>
+      <li><strong>Map Page Place Capture</strong>: Reads the currently viewed place title, address, or URL coordinates locally on supported map pages (Google Maps, Amap, Baidu Maps) when you actively add a place. Browsing history is never collected.</li>
+      <li><strong>Local Exports &amp; Imports</strong>: JSON, Markdown, offline HTML trip books, and itinerary posters are generated completely offline in your browser.</li>
+    </ul>
+
+    <h3>3. Permissions</h3>
+    <ul>
+      <li><code>storage</code>: The only requested permission, used solely to save your itineraries locally.</li>
+      <li><strong>Host Access</strong>: Strictly limited to Google Maps, Amap, and Baidu Maps domains to render the Shadow DOM itinerary drawer.</li>
+    </ul>
+
+    <h3>4. Data Deletion</h3>
+    <p>You may delete any place or itinerary inside the extension at any time, or uninstall TripMap Copilot to automatically remove all stored data from your browser.</p>
+  </main>
+</body>
+</html>

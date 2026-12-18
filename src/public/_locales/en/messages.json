@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "TripMap Copilot",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Multi-day trip planner on Google Maps™, Amap & Baidu Maps: drag-and-drop itinerary board, transit lookup, offline trip book.",
+    "description": "Short extension description (max 132 characters)"
+  }
+}

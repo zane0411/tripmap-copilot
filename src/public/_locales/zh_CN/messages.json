@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "TripMap Copilot",
+    "description": "扩展名称"
+  },
+  "extDescription": {
+    "message": "零 API 费用的多日旅游行程看板与离线手机路书（适配 Google Maps™ / 高德 / 百度地图）",
+    "description": "扩展简短描述（不超过 132 字符）"
+  }
+}
