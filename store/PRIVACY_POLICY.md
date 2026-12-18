@@ -12,7 +12,7 @@ TripMap Copilot **不拥有、不运营任何后端服务器，也不接入任�
 
 ### 2. 我们处理的数据及用途
 1. **你主动创建的行程数据**：包括行程名称、日程安排、地点名称/地址/经纬度、备注、换乘记录。这些数据仅存储在你本机浏览器的 `chrome.storage.local` 中，用于在你下次打开地图网页时恢复行程看板。
-2. **当前地图网页的地点信息（仅在支持的地图域名下）**：当你在 Google Maps、高德地图或百度地图页面点击插件内的「加入待选池 / 加入某天」按钮时，内容脚本会在浏览器本地读取当前页面展示的地点名称、地址或 URL 中的坐标参数，写入你本机的行程列表中。插件不会在后台静默记录你的浏览历史。
+2. **当前地图网页的地点信息（仅在支持的地图域名下）**：在 Google Maps、高德地图或百度地图页面上，内容脚本会在浏览器本地读取当前页面展示的地点名称、地址、URL 中的坐标参数以及路线耗时摘要，用于在抽屉中提示「当前浏览地点」。只有当你主动点击「加入待选池 / 加入某天」等按钮时，这些信息才会写入你本机的行程列表。插件不会记录或保存你的浏览历史，也不会在上述地图网站以外的任何页面运行。
 3. **导入与导出文件**：当你主动点击导出（JSON 备份、Markdown、离线 HTML 手机路书、长图海报）或导入 JSON 时，所有文件均在浏览器本地生成或解析，不经过任何远程服务器。
 
 ### 3. 权限最小化说明
@@ -39,7 +39,7 @@ TripMap Copilot **does not operate any backend servers and does not include any 
 
 ### 2. Data Processed & Purpose
 1. **User-Created Itinerary Data**: Trip names, day schedules, place names/addresses/coordinates, notes, and transit durations. Stored strictly locally in `chrome.storage.local` to persist your itinerary board across sessions.
-2. **Active Map Page Place Details (Supported Map Sites Only)**: When you visit supported map websites (Google Maps, Amap, or Baidu Maps) and actively click to add a place in the TripMap Copilot drawer, the content script reads the currently displayed place title, address, or URL coordinates locally in your browser to populate your itinerary card. We never record or transmit your browsing history.
+2. **Active Map Page Place Details (Supported Map Sites Only)**: On supported map websites (Google Maps, Amap, or Baidu Maps), the content script locally reads the currently displayed place title, address, URL coordinates, and route duration summary to show a "current place" hint in the drawer. This information is saved to your itinerary only when you actively click an add button. We never record, store, or transmit your browsing history, and the extension does not run on any other website.
 3. **Local Exports & Imports**: JSON backups, Markdown files, offline HTML trip books, and itinerary poster images are generated and parsed entirely offline inside your browser.
 
 ### 3. Permissions Justification

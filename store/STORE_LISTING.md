@@ -8,9 +8,9 @@
 
 | 目标商店 | 上传文件 | 费用 | 审核周期参考 |
 |---|---|---|---|
-| **Chrome Web Store** | `.output/tripmap-copilot-0.2.0-chrome.zip` | 一次性 $5 注册费 | 通常 1–3 个工作日 |
-| **Microsoft Edge Add-ons** | `.output/tripmap-copilot-0.2.0-chrome.zip`（与 Chrome 共用同一包） | **免费** | 通常 2–7 个工作日 |
-| **360 扩展中心（可选）** | `.output/tripmap-copilot-0.2.0-chrome-mv2.zip`（`npm run zip:mv2`） | 免费（需实名） | 视平台审核进度 |
+| **Chrome Web Store** | `.output/tripmap-copilot-0.2.1-chrome.zip` | 一次性 $5 注册费 | 通常 1–3 个工作日 |
+| **Microsoft Edge Add-ons** | `.output/tripmap-copilot-0.2.1-chrome.zip`（与 Chrome 共用同一包） | **免费** | 通常 2–7 个工作日 |
+| **360 扩展中心（可选）** | `.output/tripmap-copilot-0.2.1-chrome-mv2.zip`（`npm run zip:mv2`） | 免费（需实名） | 视平台审核进度 |
 
 ### 美术与截图素材清单（位于 `store/assets/`）
 - 插件内置图标：`src/public/icon/16.png`、`32.png`、`48.png`、`128.png`（已自动打入 zip 包）
@@ -81,6 +81,7 @@ KEY FEATURES
 • Offline Mobile Trip Book & Exports: Export a self-contained offline HTML mobile trip book (works without internet and deep-links to map navigation), shareable itinerary poster image, Markdown notes, or full JSON backup.
 
 PRIVACY FIRST
+• Interface language: Simplified Chinese (store listing available in English and Chinese).
 • 100% Local Storage: No account required, zero backend servers, zero analytics or tracking. All itinerary data stays exclusively on your device inside chrome.storage.local.
 
 Disclaimer: Google Maps™ is a trademark of Google LLC. TripMap Copilot is an independent extension and is not affiliated with or endorsed by Google, Amap, or Baidu.
@@ -110,7 +111,11 @@ Disclaimer: Google Maps™ is a trademark of Google LLC. TripMap Copilot is an i
   - 选择 **否（No, I am not using Remote code）**。所有脚本均由 WXT / Vite 在构建时静态打包在扩展包内，无任何外部 `<script>`、`eval()` 或远程模块加载。
 
 ### 3. 数据使用披露勾选（Data Usage Checkboxes）
-- 是否收集任何用户数据（个人身份信息、健康、财务、认证、个人通讯、位置、网页浏览记录、用户活动、网站内容）：**全部不勾选**（勾选声明“我不收集或传输任何用户数据 / I do not collect or transfer any user data”）。
+- 数据类别勾选（保守披露，避免「实际行为与披露不符」被拒）：
+  - **网站内容（Website content）：勾选**。理由：内容脚本会在本地读取地图页面上的地点名称、地址与路线耗时文字。
+  - **位置（Location）：勾选**。理由：行程中保存了用户收藏地点的经纬度（非用户自身 GPS，但保守起见一并披露）。
+  - 其余（个人身份、健康、财务、身份验证、个人通讯、网页浏览记录、用户活动）：**不勾选**。
+  - Chrome 官方 FAQ 明确：即使数据只在本地处理/存储、不上传服务器，也需要披露。之前建议的「全部不勾选」存在被拒风险，已更正。
 - 三个合规承诺复选框（不出售数据、不用于无关用途、不用于信用评估）：**全部勾选同意**。
 
 ---

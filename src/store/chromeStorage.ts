@@ -23,9 +23,8 @@ function getChromeStorageLocal(): ChromeStorageAreaLike | null {
 export const chromeLocalStateStorage: StateStorage = {
   getItem: async (name: string): Promise<string | null> => {
     const area = getChromeStorageLocal();
-    if (!area) {
-      return globalThis.localStorage?.getItem(name) ?? null;
-    }
+    // 不再回退到宿主网页 localStorage：内容脚本中的 localStorage 属于地图网站本身，写入会把行程泄露给宿主站点
+    if (!area) return null;
     return new Promise((resolve) => {
       area.get(name, (result) => {
         const val = result?.[name];
@@ -36,10 +35,7 @@ export const chromeLocalStateStorage: StateStorage = {
 
   setItem: async (name: string, value: string): Promise<void> => {
     const area = getChromeStorageLocal();
-    if (!area) {
-      globalThis.localStorage?.setItem(name, value);
-      return;
-    }
+    if (!area) return;
     return new Promise((resolve) => {
       area.set({ [name]: value }, () => {
         resolve();
@@ -49,10 +45,7 @@ export const chromeLocalStateStorage: StateStorage = {
 
   removeItem: async (name: string): Promise<void> => {
     const area = getChromeStorageLocal();
-    if (!area) {
-      globalThis.localStorage?.removeItem(name);
-      return;
-    }
+    if (!area) return;
     return new Promise((resolve) => {
       area.remove(name, () => {
         resolve();

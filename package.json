@@ -1,7 +1,7 @@
 {
   "name": "tripmap-copilot",
   "description": "跨平台零 API 费用的多日旅游路线规划浏览器插件（Google Maps / 高德地图 / 百度地图）",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "private": true,
   "type": "module",
   "scripts": {

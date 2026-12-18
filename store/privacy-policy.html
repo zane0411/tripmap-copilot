@@ -54,7 +54,7 @@
     <h3>2. 数据处理说明</h3>
     <ul>
       <li><strong>行程看板数据</strong>：行程名称、日程安排、地点名称/地址/坐标、备注与换乘记录仅存于本机 <code>chrome.storage.local</code>。</li>
-      <li><strong>当前地图页面抓点</strong>：仅在 Google Maps、高德地图、百度地图页面且由你主动操作时，在本地读取当前展示的地点标题、地址或 URL 坐标加入看板，不记录浏览历史。</li>
+      <li><strong>当前地图页面地点识别</strong>：仅在 Google Maps、高德地图、百度地图页面上，在本地读取当前展示的地点标题、地址、URL 坐标与路线耗时摘要用于抽屉提示；只有你主动点击加入按钮时才会写入本机行程。不记录、不保存浏览历史，也不在其他网站运行。</li>
       <li><strong>离线导出与导入</strong>：JSON 备份、Markdown、离线 HTML 手机路书及海报图片均在浏览器本地离线生成。</li>
     </ul>
 
@@ -76,7 +76,7 @@
     <h3>2. Data Processed</h3>
     <ul>
       <li><strong>Itinerary Data</strong>: Stored strictly locally in <code>chrome.storage.local</code> to persist your multi-day board across sessions.</li>
-      <li><strong>Map Page Place Capture</strong>: Reads the currently viewed place title, address, or URL coordinates locally on supported map pages (Google Maps, Amap, Baidu Maps) when you actively add a place. Browsing history is never collected.</li>
+      <li><strong>Map Page Place Detection</strong>: On supported map pages only (Google Maps, Amap, Baidu Maps), the currently viewed place title, address, URL coordinates, and route duration summary are read locally to show a hint in the drawer. They are saved to your itinerary only when you actively click an add button. Browsing history is never recorded or stored, and the extension does not run on other websites.</li>
       <li><strong>Local Exports &amp; Imports</strong>: JSON, Markdown, offline HTML trip books, and itinerary posters are generated completely offline in your browser.</li>
     </ul>
 
