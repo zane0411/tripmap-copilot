@@ -7,11 +7,13 @@ interface ChromeStorageAreaLike {
 }
 
 function getChromeStorageLocal(): ChromeStorageAreaLike | null {
-  const g = globalThis as unknown as {
-    chrome?: { storage?: { local?: ChromeStorageAreaLike } };
-    browser?: { storage?: { local?: ChromeStorageAreaLike } };
-  };
-  return g.chrome?.storage?.local ?? g.browser?.storage?.local ?? null;
+  // 直接引用 chrome.storage.local（不经由 globalThis 间接读取），确保商店自动化静态扫描能识别权限使用
+  if (typeof chrome !== 'undefined' && chrome.storage?.local) {
+    return chrome.storage.local as unknown as ChromeStorageAreaLike;
+  }
+  const b = (globalThis as unknown as { browser?: { storage?: { local?: ChromeStorageAreaLike } } })
+    .browser;
+  return b?.storage?.local ?? null;
 }
 
 /**
